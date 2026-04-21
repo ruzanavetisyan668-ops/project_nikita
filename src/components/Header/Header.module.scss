@@ -1,0 +1,161 @@
+@use "../../styles/variables" as *;
+
+.header {
+  position: fixed;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  height: 68px;
+  background: white;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+
+  .headerInner {
+    display: flex;
+    align-items: center; 
+    height: 100%;
+  }
+
+  .logo {
+    img {
+      width: 130px;
+      height: 16px; 
+      object-fit: contain;
+    }
+  }
+
+  .nav {
+    display: flex;
+    margin-right: 97px;
+
+    a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: $text-color;
+      font-weight: 500;
+
+      &:hover {
+        color: $primary-color;
+      }
+    }
+  }
+
+  .headerActions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .circleBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;  
+    font-weight: 600;
+    cursor: pointer;
+    height: 40px; 
+
+    span {
+      font-size: 14px;
+      font-weight: 600;
+    }
+  }
+
+  .lang {
+    width: 40px;
+    height: 40px;
+    background-color: #F0F5FC; 
+    color: $primary-color;     
+    border: none;
+    padding: 0;
+    position: relative;
+
+    .langDropdown {
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      display: none;
+      flex-direction: column;
+      background: #E0E0E0;
+      border: 1px solid $primary-color;
+      border-radius: 6px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      z-index: 10;
+
+      div {
+        padding: 8px 12px;
+        cursor: pointer;
+        color: $primary-color;
+
+        &:hover {
+          background: $primary-color;
+          color: #E0E0E0;
+        }
+      }
+    }
+
+    &:hover .langDropdown {
+      display: flex;
+    }
+  }
+
+  .phone {
+    width: 175px;              
+    padding: 0 16px;
+    background: transparent;    
+    border: 2px solid $primary-color; 
+    color: $primary-color;
+    gap: 8px;
+
+    img {
+      width: 20px;
+      height: 20px;
+    }
+
+    &:hover {
+      background-color: $primary-color; 
+      color: #E0E0E0;
+    }
+  }
+
+  .burgerMenu {
+    display: none;
+  }
+
+  @media screen and (max-width: 1024px) {
+    .headerInner {
+      justify-content: space-between;
+    }
+
+    .nav {
+      display: none;
+    }
+
+    .headerActions .circleBtn {
+      width: 40px !important;
+      height: 40px !important;
+      padding: 0;
+
+      &.phone {
+        span { display: none; }
+        img { display: block; }
+      }
+
+      &.lang {
+        background-color: #F0F5FC;
+        color: $primary-color;
+      }
+    }
+
+    .burgerMenu {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: auto;
+      cursor: pointer;
+      font-size: 24px;
+    }
+  }
+}

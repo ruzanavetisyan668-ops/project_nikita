@@ -1,0 +1,44 @@
+@use "../../styles/variables" as *;
+
+.scrollTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(30, 58, 138, 0.9);
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: rgba(30, 58, 138, 1);
+    transform: translateY(-3px);
+  }
+}
+
+.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (max-width: 1024px) {
+  .scrollTop {
+    bottom: 20px;
+    right: calc((100% - 360px) / 2);
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+}

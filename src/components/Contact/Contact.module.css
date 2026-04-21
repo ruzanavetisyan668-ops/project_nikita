@@ -1,0 +1,178 @@
+.contact {
+  padding: 80px 0;
+  background: #fff;
+}
+.contact .contactInner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.contact .contactContainer {
+  display: flex;
+  align-items: stretch;
+  gap: 48px;
+}
+.contact .contactContainer .contactForm {
+  width: 630px;
+  min-height: 826px;
+  display: flex;
+  flex-direction: column;
+}
+.contact .contactContainer .contactForm .title {
+  width: 630px;
+  font-size: 45px;
+  line-height: 56px;
+  margin-bottom: 16px;
+}
+.contact .contactContainer .contactForm .desc {
+  margin-bottom: 32px;
+  color: #666;
+}
+.contact .contactContainer .contactForm .form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.contact .contactContainer .contactForm .form .field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.contact .contactContainer .contactForm .form .field label {
+  width: 71px;
+  font-size: 14px;
+  line-height: 20px;
+}
+.contact .contactContainer .contactForm .form .field input,
+.contact .contactContainer .contactForm .form .field textarea,
+.contact .contactContainer .contactForm .form .field select {
+  width: 100%;
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.contact .contactContainer .contactForm .form .field textarea {
+  height: 120px;
+  padding-top: 12px;
+  resize: none;
+}
+.contact .contactContainer .contactForm .form .row {
+  display: flex;
+  gap: 20px;
+}
+.contact .contactContainer .contactForm .form .row .nameField,
+.contact .contactContainer .contactForm .form .row .surnameField {
+  flex: 0 0 305px;
+  display: flex;
+  flex-direction: column;
+}
+.contact .contactContainer .contactForm .form .row .nameField input,
+.contact .contactContainer .contactForm .form .row .surnameField input {
+  width: 100%;
+  height: 56px;
+  padding: 0 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.contact .contactContainer .contactForm .form .row .nameField label,
+.contact .contactContainer .contactForm .form .row .surnameField label {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.contact .contactContainer .contactForm .form .phoneRow {
+  display: flex;
+  gap: 12px;
+}
+.contact .contactContainer .contactForm .form .phoneRow select {
+  width: 120px;
+}
+.contact .contactContainer .contactForm .form .phoneRow input {
+  flex: 1;
+}
+.contact .contactContainer .contactForm .form .checkboxes {
+  display: flex;
+  gap: 20px;
+}
+.contact .contactContainer .contactForm .form .checkboxes .checkboxColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.contact .contactContainer .contactForm .form .submitBtn {
+  margin-bottom: 32px;
+  width: 100%;
+  height: 52px;
+  background: #3b6cff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: auto;
+}
+.contact .contactContainer .contactMap {
+  width: 598px;
+  aspect-ratio: 598/826;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.contact .contactContainer .contactMap iframe {
+  width: 100%;
+  height: 100%;
+}
+@media screen and (max-width: 1024px) {
+  .contact .contactContainer .contactMap {
+    width: 100%;
+    max-width: 360px;
+    aspect-ratio: 598/600;
+    border-radius: 12px;
+  }
+  .contact .contactContainer .contactMap iframe {
+    width: 100%;
+    height: 100%;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .contact .contactContainer {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+  .contact .contactContainer .contactForm {
+    width: 100%;
+    max-width: 630px;
+  }
+  .contact .contactContainer .contactForm .form {
+    width: 100%;
+  }
+  .contact .contactContainer .contactForm .title {
+    width: 100%;
+    font-size: 32px;
+    line-height: 40px;
+  }
+  .contact .contactContainer .contactForm .row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .contact .contactContainer .contactForm .row .nameField,
+  .contact .contactContainer .contactForm .row .surnameField {
+    width: 100%;
+    flex: none;
+  }
+  .contact .contactContainer .contactForm .submitBtn {
+    width: 328px;
+    height: 48px;
+  }
+  .contact .contactContainer .contactForm .checkboxes {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .contact .contactContainer .contactForm .checkboxColumn {
+    flex-direction: column;
+    gap: 12px;
+  }
+}/*# sourceMappingURL=Contact.module.css.map */

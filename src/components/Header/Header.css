@@ -1,0 +1,150 @@
+.header {
+  position: fixed;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  height: 68px;
+  background: white;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+}
+.header .header-inner {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+.header .header-inner .logo img {
+  width: 130px;
+  height: 16px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.header .header-inner .nav {
+  display: flex;
+  margin-right: 97px;
+}
+.header .header-inner .nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+.header .header-inner .nav a:hover {
+  color: #3b6cff;
+}
+.header .header-inner .header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.header .header-inner .header-actions .circle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  height: 40px;
+}
+.header .header-inner .header-actions .circle-btn span {
+  font-size: 14px;
+  font-weight: 600;
+}
+.header .header-inner .header-actions .circle-btn.lang {
+  width: 40px;
+  height: 40px;
+  background-color: #F0F5FC;
+  color: #3b6cff;
+  border: none;
+  padding: 0;
+  position: relative;
+}
+.header .header-inner .header-actions .circle-btn.lang .lang-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: none;
+  flex-direction: column;
+  background: #E0E0E0;
+  border: 1px solid #3b6cff;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+.header .header-inner .header-actions .circle-btn.lang .lang-dropdown div {
+  padding: 8px 12px;
+  cursor: pointer;
+  color: #3b6cff;
+}
+.header .header-inner .header-actions .circle-btn.lang .lang-dropdown div:hover {
+  background: #3b6cff;
+  color: #E0E0E0;
+}
+.header .header-inner .header-actions .circle-btn.lang:hover .lang-dropdown {
+  display: flex;
+}
+.header .header-inner .header-actions .circle-btn.phone {
+  width: 175px;
+  padding: 0 16px;
+  background: transparent;
+  border: 2px solid #3b6cff;
+  color: #3b6cff;
+  gap: 8px;
+}
+.header .header-inner .header-actions .circle-btn.phone img {
+  width: 20px;
+  height: 20px;
+}
+.header .header-inner .header-actions .circle-btn.phone span {
+  font-size: 14px;
+  font-weight: 600;
+}
+.header .header-inner .header-actions .circle-btn.phone:hover {
+  background-color: #3b6cff;
+  color: #E0E0E0;
+}
+.header .burger_menu {
+  display: none;
+}
+@media screen and (max-width: 1024px) {
+  .header .container {
+    margin: 0;
+    max-width: 100%;
+    padding-left: 0;
+  }
+  .header .header-inner {
+    justify-content: space-between;
+  }
+  .header .header-inner .nav {
+    display: none;
+  }
+  .header .header-inner .logo img {
+    width: 130px;
+    height: 16px;
+  }
+  .header .header-actions .circle-btn {
+    width: 40px !important;
+    height: 40px !important;
+    padding: 0;
+  }
+  .header .header-actions .circle-btn.phone span {
+    display: none;
+  }
+  .header .header-actions .circle-btn.phone img {
+    display: block;
+  }
+  .header .header-actions .circle-btn.lang {
+    background-color: #F0F5FC;
+    color: #3b6cff;
+  }
+  .header .burger_menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    cursor: pointer;
+    font-size: 24px;
+  }
+}/*# sourceMappingURL=Header.css.map */

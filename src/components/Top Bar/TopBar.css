@@ -1,0 +1,27 @@
+.top-bar {
+  background: linear-gradient(90deg, #3b6cff, #5f8cff);
+  color: #fff;
+  padding: 10px 15px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+.top-bar p {
+  margin: 0;
+}
+.top-bar p a {
+  color: #fff;
+  font-weight: 600;
+  margin-left: 10px;
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 1024px) {
+  .top-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}/*# sourceMappingURL=TopBar.css.map */

@@ -1,0 +1,117 @@
+@use "../../styles/variables" as *;
+
+.hero {
+  background: #ffffff;
+  padding: 6.66% 0;
+
+  .heroGrid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .heroLeft {
+    width: 48%;
+
+    h1 {
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #555;
+      max-width: 90%;
+      margin-bottom: 30px;
+    }
+
+    .btnPrimary {
+      font-size: 16px;
+      font-weight: 600;
+      color: #3675D9;
+      background-color: #fff;
+      border: 2px solid #3675D9;
+      border-radius: 8px;
+      width: 180px;
+      height: 48px;
+      cursor: pointer;
+      transition: all 0.2s;
+
+      &:hover {
+        background-color: #3675D9;
+        color: #fff;
+      }
+    }
+  }
+
+  .heroRight {
+    width: 48%;
+
+    .heroImage {
+      width: 100%;
+      aspect-ratio: 628 / 572;
+      border-radius: 50%;
+      overflow: hidden;
+
+      img,
+      video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .heroGrid {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+      width: 328px;
+      margin: 0 auto;
+    }
+
+    .heroRight {
+      width: 100%;
+
+      .heroImage {
+        width: 100%;
+        height: 100%;
+        border-radius: unset;
+        overflow: hidden;
+      }
+    }
+
+    .heroLeft {
+      order: 2;
+      width: 328px;
+      height: 420px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+
+      h1 {
+        font-size: 24px;
+        margin-bottom: 16px;
+      }
+
+      p {
+        font-size: 16px;
+        margin-bottom: 20px;
+        color: #555;
+      }
+
+      .btnPrimary {
+        width: 100%;
+        max-width: 328px;
+        height: 48px;
+        font-size: 16px;
+        border-radius: 8px;
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+.services {
+  padding: 6% 0;
+  background: #fff;
+}
+
+.desktopView {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.mobileView {
+  display: none;
+}
+
+.serviceCard {
+  background: rgba(225, 234, 249, 0.5019607843);
+  border-radius: 16px;
+  padding: 16px;
+  width: 312px;
+  height: 382px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.serviceCard h3 {
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 18px;
+}
+.serviceCard p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #4f4f4f;
+}
+.serviceCard .Card {
+  margin-bottom: 12px;
+  width: 100%;
+  aspect-ratio: 412/272;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.serviceCard .Card img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.swiper-pagination-bullets {
+  display: flex;
+  justify-content: center;
+}
+
+.title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+@media (max-width: 1024px) {
+  :global(.swiper-slide) {
+    width: 312px !important;
+  }
+  .desktopView {
+    display: none;
+  }
+  .mobileView {
+    display: block;
+  }
+  .servicesSlider {
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+  .serviceCard {
+    margin: 0 auto;
+  }
+}/*# sourceMappingURL=Services.module.css.map */

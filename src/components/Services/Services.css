@@ -1,0 +1,55 @@
+.services {
+  padding: 6% 0;
+  background: #fff;
+}
+.services .services-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2%;
+  width: 100%;
+  box-sizing: border-box;
+}
+.services .services-inner .service-card {
+  background: #e7e7e9;
+  border-radius: 2%;
+  padding: 2%;
+  flex: 1 1 30%;
+  min-width: 312px;
+  max-width: 412px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 2% 5% rgba(0, 0, 0, 0.05);
+}
+.services .services-inner .service-card .Card {
+  margin-bottom: 2%;
+}
+.services .services-inner .service-card .Card img {
+  width: 70%;
+  height: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.services .services-inner .service-card h3 {
+  font-size: 1.2em;
+  margin-bottom: 1%;
+  font-weight: 600;
+}
+.services .services-inner .service-card p {
+  font-size: 1em;
+  color: #555;
+}
+@media (max-width: 800px) {
+  .services .services-inner {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .services .services-inner .service-card {
+    width: 90%;
+    max-width: 100%;
+  }
+}

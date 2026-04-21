@@ -1,0 +1,164 @@
+@import "../../styles/variables";
+
+/* HERO */
+.hero {
+  padding: 100px 0;
+  position: relative;
+
+  .heroGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .heroLeft {
+    h1 {
+      font-size: 48px;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 32px;
+    }
+
+    .heroActions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+
+      .btnPrimary {
+        background-color: $primary-color;
+        color: $bg-light;
+        border: none;
+        padding: 12px 24px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      img {
+        width: 52px;
+        height: 52px;
+      }
+    }
+  }
+
+  .heroRight {
+    .heroImage {
+      video {
+        aspect-ratio: 628 / 572;
+        object-fit: cover;
+        width: 100%;
+      }
+    }
+  }
+
+  /* ✅ FIXED CENTER TEXT */
+  .heroCenter {
+    text-align: center;
+    margin-top: 40px;
+    font-weight: 500;
+    width: 100%;
+  }
+}
+
+/* PARTNERS */
+.partners {
+  padding: 60px 0;
+
+  .partnersInner {
+    width: 100%;
+  }
+
+  .partnersSlider {
+    width: 100%;
+  }
+
+  .slide {
+    display: flex;
+    justify-content: center;
+  }
+
+  .partner {
+    width: 156px;
+    height: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      width: 156px;
+      height: 56px;
+      object-fit: contain;
+    }
+  }
+
+  :global(.swiper-pagination) {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 12px;
+  }
+
+  :global(.swiper-pagination-bullet) {
+    width: 8px;
+    height: 8px;
+    background: #3675D9;
+    opacity: 0.3;
+    border-radius: 50%;
+  }
+
+  :global(.swiper-pagination-bullet-active) {
+    opacity: 1;
+  }
+}
+
+/* 🖥 desktop hide pagination */
+@media (min-width: 1024px) {
+  .partners {
+    :global(.swiper-pagination) {
+      display: none;
+    }
+  }
+}
+
+/* 📱 MOBILE */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 40px 16px;
+
+    .heroGrid {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+
+    .heroLeft {
+      order: 2;
+      text-align: center;
+
+      h1 {
+        font-size: 28px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+    }
+
+    .heroRight {
+      order: 1;
+    }
+
+    .heroCenter {
+      margin-top: 24px;
+      font-size: 14px;
+      text-align: center;
+    }
+  }
+}

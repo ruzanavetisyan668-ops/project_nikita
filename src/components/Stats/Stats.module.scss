@@ -1,0 +1,45 @@
+@use "../../styles/variables";
+
+.stats {
+  width: 100%;
+  padding: 60px 0;
+
+  .statsInner {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    /* 🔥 BOX BACKGROUND HERE */
+    background: #f7f9ff;
+    border-radius: 16px;
+    padding: 40px 20px;
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1 1 250px;
+    min-width: 200px;
+    max-width: 300px;
+
+    h2 {
+      font-size: 48px;
+      font-weight: 600;
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    p {
+      font-size: 18px;
+      color: #555;
+      margin-top: 8px;
+    }
+  }
+}

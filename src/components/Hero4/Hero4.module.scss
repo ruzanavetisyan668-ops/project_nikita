@@ -1,0 +1,130 @@
+.hero4 {
+  background: #ffffff;
+  padding: 80px 0;
+  position: relative;
+
+  .heroGrid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: nowrap;
+    max-width: 1520px;
+    margin: 0 auto;
+
+    .heroLeft {
+      flex: 1;
+      min-width: 300px;
+
+      h4 {
+        font-size: 18px;
+        font-weight: 500;
+        margin-bottom: 10px;
+      }
+
+      h1 {
+        font-size: 40px;
+        font-weight: 700;
+        line-height: 1.3;
+        margin-bottom: 20px;
+      }
+
+      p {
+        font-size: 18px;
+        color: #555;
+        margin-bottom: 30px;
+        max-width: 90%;
+      }
+
+      .btnPrimary {
+        width: 180px;        
+        height: 48px;
+        background: #fff;    
+        color: #3675D9;    
+        border: 2px solid #3675D9; 
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+
+        &:hover {
+          background: #3675D9;
+          color: #fff;
+        }
+      }
+    }
+
+    .heroRight {
+      .heroImage {
+        width: 100%;
+        aspect-ratio: 736 / 512; 
+        border-radius: 16px;
+        overflow: hidden;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .heroGrid {
+      flex-direction: column; 
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+      max-width: 100%;
+    }
+
+    .heroRight {
+      order: 0;
+
+      .heroImage {
+        width: 328px;  
+        height: 228px; 
+        border-radius: 16px; 
+        overflow: hidden;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+
+    .heroLeft {
+      order: 1; 
+      width: 328px; 
+      height: 420px; 
+      max-width: 328px;
+
+      h4 {
+        font-size: 16px;
+        margin-bottom: 5px;
+      }
+
+      h1 {
+        font-size: 24px;
+        line-height: 1.3;
+        margin-bottom: 16px;
+      }
+
+      p {
+        font-size: 16px;
+        margin: 0 auto 20px auto;
+        color: #555;
+      }
+
+      .btnPrimary {
+        width: 100%;    
+        max-width: 328px;
+        height: 48px;
+        font-size: 16px;
+      }
+    }
+  }
+}

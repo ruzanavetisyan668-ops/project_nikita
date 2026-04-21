@@ -1,0 +1,50 @@
+.topBar {
+  background: linear-gradient(90deg, #3b6cff, #5f8cff);
+  color: #fff;
+  padding: 10px 40px 10px 15px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  position: relative;
+}
+.topBar p {
+  margin: 0;
+}
+.topBar .seeMore {
+  color: #fff;
+  font-weight: 600;
+  margin-left: 10px;
+  text-decoration: underline;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.topBar .seeMore img {
+  width: 14px;
+  height: 14px;
+}
+.topBar .closeBtn {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+.topBar .closeBtn:hover {
+  opacity: 1;
+}
+
+@media screen and (max-width: 1024px) {
+  .topBar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}/*# sourceMappingURL=TopBar.module.css.map */
