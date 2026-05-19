@@ -1,6 +1,4 @@
-@use "../../styles/variables" as *;
-
-.hero2 {
+.hero {
   background: #ffffff;
   padding: 60px 0;
 
@@ -9,11 +7,14 @@
     justify-content: space-between;
     align-items: center;
     gap: 30px;
-    flex-wrap: wrap;
+  }
+
+  .reverse {
+    flex-direction: row-reverse;
   }
 
   .heroLeft {
-    width: 40%;
+    width: 48%;
 
     h1 {
       font-size: 48px;
@@ -25,22 +26,20 @@
     p {
       font-size: 18px;
       color: #555;
-      max-width: 90%;
       margin-bottom: 30px;
+      max-width: 90%;
     }
-  }
 
-  .heroActions {
     .btnPrimary {
-      font-size: 16px;
       width: 180px;
       height: 48px;
       background: #fff;
       color: #3675D9;
       border: 2px solid #3675D9;
       border-radius: 8px;
+      font-weight: 600;
       cursor: pointer;
-      transition: all 0.2s;
+      transition: 0.3s;
 
       &:hover {
         background: #3675D9;
@@ -50,13 +49,13 @@
   }
 
   .heroRight {
-    width: 40%;
-    position: relative;
+    width: 48%;
 
     .heroImage {
+      width: 100%;
       aspect-ratio: 628 / 572;
+      overflow: hidden;
 
-      img,
       video {
         width: 100%;
         height: 100%;
@@ -64,8 +63,10 @@
       }
     }
   }
+}
 
-  @media screen and (max-width: 1024px) {
+@media (max-width: 1024px) {
+  .hero {
     .heroGrid {
       flex-direction: column;
       align-items: center;
@@ -75,25 +76,12 @@
       margin: 0 auto;
     }
 
-    .heroRight {
-      order: 0;
-      width: 328px;
-      display: flex;
-      justify-content: center;
-
-      .heroImage {
-        width: 328px;
-        height: 298px;
-        border-radius: 8px;
-        overflow: hidden;
-      }
+    .reverse {
+      flex-direction: column;
     }
 
     .heroLeft {
-      order: 1;
       width: 328px;
-      max-width: 328px;
-      height: 420px;
 
       h1 {
         font-size: 24px;
@@ -102,16 +90,23 @@
 
       p {
         font-size: 16px;
-        margin: 0 auto 20px auto;
-        color: #555;
+        margin-bottom: 20px;
+      }
+
+      .btnPrimary {
+        width: 100%;
+        max-width: 328px;
+        height: 48px;
       }
     }
 
-    .heroActions .btnPrimary {
-      width: 100%;
-      max-width: 328px;
-      height: 48px;
-      font-size: 16px;
+    .heroRight {
+      width: 328px;
+
+      .heroImage {
+        width: 328px;
+        height: 298px;
+      }
     }
   }
 }
