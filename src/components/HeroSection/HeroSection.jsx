@@ -13,7 +13,6 @@ const heroData = [
       "Mobile ID-ն անձի նույնականացման, ինչպես նաև էլեկտրոնային եղանակով ստորագրելու հարթակ է։",
     button: "Իմանալ ավելին",
     video: myVideo1,
-    reverse: false,
   },
 
   {
@@ -23,7 +22,6 @@ const heroData = [
       "Mobile ID-ն անձի նույնականացման, ինչպես նաև էլեկտրոնային եղանակով ստորագրելու հարթակ է: Համակարգը հնարավորություն է տալիս ստորագրել ցանկացած փաստաթուղթ առանց հավելյալ ջանքերի:",
     button: "Իմանալ ավելին",
     video: myVideo2,
-    reverse: true,
   },
 
   {
@@ -33,25 +31,20 @@ const heroData = [
       "Mobile ID-ն անձի նույնականացման, ինչպես նաև էլեկտրոնային եղանակով ստորագրելու հարթակ է: Համակարգը հնարավորություն է տալիս ստորագրել ցանկացած փաստաթուղթ առանց հավելյալ ջանքերի:",
     button: "Իմանալ ավելին",
     video: myVideo3,
-    reverse: false,
   },
 ];
 
 const HeroSection = () => {
   return (
-    <>
+    <div className={styles.wrapper}>
       {heroData.map((item) => (
         <section className={styles.hero} key={item.id}>
           <div
-            className={`container ${styles.heroGrid} ${
-              item.reverse ? styles.reverse : ""
-            }`}
+            className={styles.heroGrid}
           >
             <div className={styles.heroLeft}>
               <h1>{item.title}</h1>
-
               <p>{item.description}</p>
-
               <button className={styles.btnPrimary}>
                 {item.button}
               </button>
@@ -67,7 +60,7 @@ const HeroSection = () => {
           </div>
         </section>
       ))}
-    </>
+    </div>
   );
 };
 

@@ -17,17 +17,14 @@ const HomePage = () => {
       <TopBar />
 
       <div className={styles.container}>
-        <Header />
         <Herofirst/>
         <Services />
         <HeroSection />
         <HeroStats />
         <Contact />
         <ScrollTop />
-<ScrollTop />
+        <ScrollTop />
       </div>
-
-      <Footer />
     </div>
   );
 };

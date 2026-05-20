@@ -1,7 +1,7 @@
 import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
-import Navbar from "./components/Navbar/Navbar";
 import React from "react";
+import HomePage from "./pages/HomePage/HomePage";
 
 
 export default function Layout() {
@@ -10,8 +10,7 @@ export default function Layout() {
 
     return <div>
         <Header/>
-        <Navbar/>
-
+        <HomePage/>
         <Footer/>
     </div>
 }

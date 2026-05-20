@@ -28,82 +28,82 @@ const HeroSection = () => {
   ];
 
   return (
-    <>
-      <section className={styles.hero}>
-        <div className={`container ${styles.heroGrid}`}>
+    <div className={styles.wrapper}>
+      <div className={styles.container}>
+        <section className={styles.hero}>
+          <div className={`container ${styles.heroGrid}`}>
 
-          {/* LEFT */}
-          <div className={styles.heroLeft}>
-            <h1>
-              Խելացի մարքեթինգ,<br />
-              Ձեր բիզնեսի համար 💡
-            </h1>
+            {/* LEFT */}
+            <div className={styles.heroLeft}>
+              <h1>
+                Խելացի մարքեթինգ,<br />
+                Ձեր բիզնեսի համար 💡
+              </h1>
 
-            <p>
-              Ուղարկեք զանգվածային SMS և WEB հաղորդագրություններ արագ և արդյունավետ։
-            </p>
+              <p>
+                Ուղարկեք զանգվածային SMS և WEB հաղորդագրություններ արագ և արդյունավետ։
+              </p>
 
-            <div className={styles.heroActions}>
-              <button className={styles.btnPrimary}>Կապ մեզ հետ</button>
-              <img src={Pause} alt="pause" />
+              <div className={styles.heroActions}>
+                <button className={styles.btnPrimary}>Կապ մեզ հետ</button>
+                <img src={Pause} alt="pause" />
+              </div>
             </div>
+
+            {/* RIGHT */}
+            <div className={styles.heroRight}>
+              <div className={styles.heroImage}>
+                <video autoPlay loop muted playsInline>
+                  <source src={myVideo} type="video/webm" />
+                </video>
+              </div>
+            </div>
+
           </div>
 
-          {/* RIGHT */}
-          <div className={styles.heroRight}>
-            <div className={styles.heroImage}>
-              <video autoPlay loop muted playsInline>
-                <source src={myVideo} type="video/webm" />
-              </video>
-            </div>
+          <p className={styles.heroCenter}>
+            Միացե՛ք արդեն աճող 4000+ ընկերություններին
+          </p>
+        </section>
+
+        <section className={styles.partners}>
+          <div className={`container ${styles.partnersInner}`}>
+
+            <Swiper
+                modules={[Autoplay, Pagination]}
+                spaceBetween={16}
+                slidesPerView={2}
+                loop={true}
+                autoplay={{
+                  delay: 2000,
+                  disableOnInteraction: false,
+                }}
+                pagination={{
+                  clickable: true,
+                  dynamicBullets: true
+                }}
+                breakpoints={{
+                  1024: {
+                    slidesPerView: 6,
+                    autoplay: false,
+                    loop: false,
+                  },
+                }}
+                className={styles.partnersSlider}
+            >
+              {partners.map((partner, idx) => (
+                  <SwiperSlide key={idx} className={styles.slide}>
+                    <div className={styles.partner}>
+                      <img src={partner.img} alt={partner.alt} />
+                    </div>
+                  </SwiperSlide>
+              ))}
+            </Swiper>
+
           </div>
-
-        </div>
-
-        {/* 🔥 FIXED CENTER TEXT (OUTSIDE GRID) */}
-        <p className={styles.heroCenter}>
-          Միացե՛ք արդեն աճող 4000+ ընկերություններին
-        </p>
-      </section>
-
-      {/* PARTNERS */}
-      <section className={styles.partners}>
-        <div className={`container ${styles.partnersInner}`}>
-
-          <Swiper
-            modules={[Autoplay, Pagination]}
-            spaceBetween={16}
-            slidesPerView={2}
-            loop={true}
-            autoplay={{
-              delay: 2000,
-              disableOnInteraction: false,
-            }}
-            pagination={{
-              clickable: true,
-              dynamicBullets: true
-            }}
-            breakpoints={{
-              1024: {
-                slidesPerView: 6,
-                autoplay: false,
-                loop: false,
-              },
-            }}
-            className={styles.partnersSlider}
-          >
-            {partners.map((partner, idx) => (
-              <SwiperSlide key={idx} className={styles.slide}>
-                <div className={styles.partner}>
-                  <img src={partner.img} alt={partner.alt} />
-                </div>
-              </SwiperSlide>
-            ))}
-          </Swiper>
-
-        </div>
-      </section>
-    </>
+        </section>
+      </div>
+    </div>
   );
 };
 
